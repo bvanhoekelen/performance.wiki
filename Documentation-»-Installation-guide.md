@@ -1,6 +1,6 @@
 # Tables of contents
-- [Installation for laravel](install-with-Laravel)
-- [Installation for composer](install-with-composer)
+- [Installation for laravel](#install-with-Laravel)
+- [Installation for composer](#install-with-composer)
 
 ## Install with Laravel
 Get PHP performance tool by running the composer command in the command line. 
