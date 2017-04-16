@@ -21,4 +21,4 @@ Performance::results();
 ## Documentation
 - [Installation guide](/bvanhoekelen/performance/wiki/Doc-%C2%BB-Installation-guide)
 - [Function overview](/bvanhoekelen/performance/wiki/Doc-%C2%BB-functions)
-
+- [Config overview](/bvanhoekelen/performance/wiki/Doc-%C2%BB-config)
