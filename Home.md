@@ -2,6 +2,23 @@
 
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/php-performance-tool.png" alt="PHP performance tool" /></p>
 
+## Easy to use
+```php
+// Add namespace at the top
+use Performance\Performance;
+
+// Set measure point
+Performance::point();
+
+//
+// Run test code
+//
+
+// Finish all tasks and show test results
+Performance::results();
+```
+
 ## Documentation
 - [Installation guide](/bvanhoekelen/performance/wiki/Doc-%C2%BB-Installation-guide)
 - [Function overview](/bvanhoekelen/performance/wiki/Doc-%C2%BB-functions)
+
