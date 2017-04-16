@@ -1,6 +1,6 @@
 # Welcome to the php performance tool wiki!
 
-<p align="center"><img src="/assets/raw/php-performance-tool.png" alt="PHP performance tool" /></p>
+<p align="center"><img src="../assets/raw/php-performance-tool.png" alt="PHP performance tool" /></p>
 
 ## Highlight
 - Measure easily the performance of your PHP script across multiple platforms
