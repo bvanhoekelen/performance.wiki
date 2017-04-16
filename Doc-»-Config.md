@@ -1,0 +1,21 @@
+# Tables of contents
+- [How to set or get a config item](#how-to-set-or-get-a-config-item)
+- [List of config items](#list-of-config-items)
+
+
+## How to set or get a config item
+```php
+// Add namespace at the top
+use Performance\Config;
+
+// Set config item
+Config::set(Config::CONSOLE_LIVE, true);
+
+// Get config item 
+Config::get(Config::CONSOLE_LIVE);
+```
+
+## List of config items
+Config item | type | default
+--- | --- | ---
+Config::CONSOLE_LIVE | boolean | `false`
