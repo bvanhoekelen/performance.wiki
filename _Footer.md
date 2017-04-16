@@ -1,0 +1,1 @@
+Return to [wiki home page](/bvanhoekelen/performance/wiki)
