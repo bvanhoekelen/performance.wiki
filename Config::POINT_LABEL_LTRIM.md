@@ -17,7 +17,7 @@ Related config item [Config::POINT_LABEL_RTRIM](https://github.com/bvanhoekelen/
 use Performance\Config;
 
 // Set config
-Config::set(Config::POINT_LABEL_RTRIM, 'stringAsMasker');
+Config::set(Config::POINT_LABEL_LTRIM, 'stringAsMasker');
 ```
 
 ***
