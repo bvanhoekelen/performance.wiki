@@ -1,0 +1,89 @@
+# Tables of contents
+- [Purpose](#purpose)
+- [Exemple](#exemple)
+    - [Normal state](#normal-state)
+    - [With config item](#with-config-item)
+    - [Code](#code)
+
+## Purpose
+You can specify the right characters you want to strip from the point label.
+
+Related config item [Config::POINT_LABEL_LTRIM](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_LTRIM)
+
+***
+
+## Exemple
+Note: pay attention on the point label name.
+### Normal state
+<p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/config-without-mask.png" alt="PHP performance tool - Config::POINT_LABEL_RTRIM without mask" /></p>
+
+### With config item
+<p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/config-with-mask.png" alt="PHP performance tool - Config::POINT_LABEL_RTRIM with mask" /></p>
+
+## Code
+```php
+use Performance\Performance;
+use Performance\Config;
+
+// Bootstrap class
+$foo = new Foo();
+
+class Foo
+{
+    public function __construct()
+    {
+        // You can specify the characters you want to strip
+        Config::set(Config::POINT_LABEL_LTRIM, 'synchronize');
+        Config::set(Config::POINT_LABEL_RTRIM, 'Run');
+
+        $this->synchronizeTaskARun();
+        $this->synchronizeTaskBRun();
+        $this->synchronizeTaskCRun();
+
+        // Finish all tasks and show test results
+        Performance::results();
+    }
+
+    public function synchronizeTaskARun()
+    {
+        // Set point Task A
+        Performance::point(__FUNCTION__);
+
+        //
+        // Run code
+        sleep(1);
+        //
+
+        // Finish point Task C
+        Performance::finish();
+    }
+
+    public function synchronizeTaskBRun()
+    {
+        // Set point Task B
+        Performance::point(__FUNCTION__);
+
+        //
+        // Run code
+        sleep(1);
+        //
+
+        // Finish point Task B
+        Performance::finish();
+    }
+
+    public function synchronizeTaskCRun()
+    {
+        // Set point Task C
+        Performance::point(__FUNCTION__);
+
+        //
+        // Run code
+        sleep(1);
+        //
+
+        // Finish point Task C
+        Performance::finish();
+    }
+}
+```
