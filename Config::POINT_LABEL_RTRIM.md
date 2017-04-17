@@ -1,14 +1,17 @@
 # Tables of contents
 - [Purpose](#purpose)
+- [Code](#code)
 - [Exemple](#exemple)
     - [Normal state](#normal-state)
     - [With config item](#with-config-item)
-    - [Code](#code)
+    - [Code fragment](#code-fragment)
 
 ## Purpose
 You can specify the right characters you want to strip from the point label.
 
 Related config item [Config::POINT_LABEL_LTRIM](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_LTRIM)
+
+## Code fragment
 
 ```php
 // Add namespace at the top 
