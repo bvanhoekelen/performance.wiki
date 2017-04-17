@@ -11,7 +11,7 @@ You can specify the right characters you want to strip from the point label.
 
 Related config item [Config::POINT_LABEL_LTRIM](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_LTRIM)
 
-## Code fragment
+## Code
 
 ```php
 // Add namespace at the top 
@@ -31,7 +31,7 @@ Note: pay attention on the point label name.
 ### With config item
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/config-with-mask.png" alt="PHP performance tool - Config::POINT_LABEL_RTRIM with mask" /></p>
 
-## Code
+## Code fragment
 ```php
 use Performance\Performance;
 use Performance\Config;
