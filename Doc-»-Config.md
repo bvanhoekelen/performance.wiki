@@ -2,6 +2,8 @@
 - [How to set or get a config item](#how-to-set-or-get-a-config-item)
 - [List of config items](#list-of-config-items)
 
+***
+
 ## How to set or get a config item
 ```php
 // Add namespace at the top
