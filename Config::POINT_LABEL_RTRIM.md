@@ -10,6 +10,14 @@ You can specify the right characters you want to strip from the point label.
 
 Related config item [Config::POINT_LABEL_LTRIM](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_LTRIM)
 
+```php
+// Add namespace at the top 
+use Performance\Config;
+
+// Set config
+Config::set(Config::POINT_LABEL_LTRIM, 'stringAsMasker');
+```
+
 ***
 
 ## Exemple
