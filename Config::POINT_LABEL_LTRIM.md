@@ -1,15 +1,17 @@
 # Tables of contents
 - [Purpose](#purpose)
+- [Code](#code)
 - [Exemple](#exemple)
     - [Normal state](#normal-state)
     - [With config item](#with-config-item)
-    - [Code](#code)
+    - [Code fragment](#code-fragment)
 
 ## Purpose
 You can specify the left characters you want to strip from the point label.
 
 Related config item [Config::POINT_LABEL_RTRIM](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_RTRIM)
 
+## Code
 ```php
 // Add namespace at the top 
 use Performance\Config;
@@ -28,7 +30,7 @@ Note: pay attention on the point label name.
 ### With config item
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/config-with-mask.png" alt="PHP performance tool - Config::POINT_LABEL_LTRIM with mask" /></p>
 
-## Code
+## Code fragment
 ```php
 use Performance\Performance;
 use Performance\Config;
