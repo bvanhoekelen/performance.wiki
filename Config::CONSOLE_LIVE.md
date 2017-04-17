@@ -6,7 +6,7 @@
     - [With config item](#with-config-item)
 
 ## Purpose
-You can specify if the console results are display live or not.
+You can specify if the console results are display live or not. When it live, the results are displayed instantly. Otherwise, the script executed first and then show the results.
 
 ## Code
 ```php
