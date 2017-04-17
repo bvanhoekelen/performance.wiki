@@ -2,6 +2,14 @@
 
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/php-performance-tool.png" alt="PHP performance tool" /></p>
 
+## Documentation
+- [Installation guide](/bvanhoekelen/performance/wiki/Doc-%C2%BB-Installation-guide)
+- [How to use](/bvanhoekelen/performance/wiki/Doc-%C2%BB-How-to-use)
+- [Function overview](/bvanhoekelen/performance/wiki/Doc-%C2%BB-functions)
+- [Config overview](/bvanhoekelen/performance/wiki/Doc-%C2%BB-config)
+
+***
+
 ## Easy to use
 ```php
 // Add namespace at the top
@@ -17,9 +25,3 @@ Performance::point();
 // Finish all tasks and show test results
 Performance::results();
 ```
-
-## Documentation
-- [Installation guide](/bvanhoekelen/performance/wiki/Doc-%C2%BB-Installation-guide)
-- [How to use](/bvanhoekelen/performance/wiki/Doc-%C2%BB-How-to-use)
-- [Function overview](/bvanhoekelen/performance/wiki/Doc-%C2%BB-functions)
-- [Config overview](/bvanhoekelen/performance/wiki/Doc-%C2%BB-config)
