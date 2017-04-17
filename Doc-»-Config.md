@@ -18,5 +18,5 @@ Config::get(Config::CONSOLE_LIVE);
 Config item | type | default | explanation
 --- | --- | --- | ---
 Config::CONSOLE_LIVE | boolean | `false` | Determined if the console results are live or not
-Config::POINT_LABEL_LTRIM | string | `false` | You can specify the left characters you want to strip form the point label
-Config::POINT_LABEL_RTRIM | string | `false` | You can specify the right characters you want to strip form the point label
+[Config::POINT_LABEL_LTRIM](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_LTRIM) | string | `false` | You can specify the left characters you want to strip form the point label
+[Config::POINT_LABEL_RTRIM](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_RTRIM) | string | `false` | You can specify the right characters you want to strip form the point label
