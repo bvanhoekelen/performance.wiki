@@ -1,0 +1,28 @@
+# Tables of contents
+- [Purpose](#purpose)
+- [Code](#code)
+- [Exemple](#exemple)
+    - [Normal state](#normal-state)
+    - [With config item](#with-config-item)
+
+## Purpose
+You can specify if the console results are display live or not.
+
+## Code
+```php
+// Add namespace at the top 
+use Performance\Config;
+
+// Set config
+Config::set(Config::CONSOLE_LIVE, true);  // true or false
+```
+
+***
+
+## Exemple
+Note: pay attention on the red text live.
+### Normal state
+<p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/config-console-not-live.png" alt="PHP performance tool - Config:: CONSOLE_LIVE not live" /></p>
+
+### With config item
+<p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/config-console-live.png" alt="PHP performance tool - Config:: CONSOLE_LIVE with mask" /></p>
