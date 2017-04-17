@@ -19,3 +19,5 @@ Config::get(Config::CONSOLE_LIVE);
 Config item | type | default
 --- | --- | ---
 Config::CONSOLE_LIVE | boolean | `false`
+Config::POINT_LABEL_LTRIM | string | `false`
+Config::POINT_LABEL_RTRIM | string | `false`
