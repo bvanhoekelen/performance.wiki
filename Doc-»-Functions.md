@@ -3,6 +3,8 @@
 - [Performance::finish()](#finish)
 - [Performance::results()](#results)
 
+***
+
 ## Point
 Set measuring point with or without a label
 
