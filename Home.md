@@ -7,6 +7,7 @@
 - [How to use](/bvanhoekelen/performance/wiki/Doc-how-to-use)
 - [Function overview](/bvanhoekelen/performance/wiki/Doc-functions)
 - [Config overview](/bvanhoekelen/performance/wiki/Doc-config)
+- [Export handler](/bvanhoekelen/performance/wiki/Export-handler)
 
 ***
 
