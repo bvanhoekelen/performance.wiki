@@ -9,7 +9,7 @@
 ## Purpose
 You can specify the right characters you want to strip from the point label.
 
-Related config item [Config::POINT_LABEL_LTRIM](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_LTRIM)
+Related config item [Config::setPointLabelLTrim()](https://github.com/bvanhoekelen/performance/wiki/Config-point-label-L-trim)
 
 ## Code
 
