@@ -16,7 +16,7 @@ Config::setConsoleLive(true);
 ## List of config items
 Config item | default | explanation
 --- | --- | ---
-[Config::setConsoleLive()](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3ACONSOLE_LIVE) | `false` | Determined if the console results are live or not
+[Config::setConsoleLive()](https://github.com/bvanhoekelen/performance/wiki/Config-console-Live) | `false` | Determined if the console results are live or not
 [Config::setPointLabelLTrim()](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_LTRIM) | `false` | You can specify the left characters you want to strip form the point label
 [Config::setPointLabelRTrim()](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3APOINT_LABEL_RTRIM) | `false` | You can specify the right characters you want to strip form the point label
 [Config::setEnableTool()](https://github.com/bvanhoekelen/performance/wiki/Config%3A%3AENABLE_TOOL) | `true` | You can enable or disable the performance tool by boolean or ENV variable 
