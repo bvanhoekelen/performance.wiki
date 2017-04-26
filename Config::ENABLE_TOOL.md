@@ -14,11 +14,11 @@ You can enable or disable the performance tool. There are two ways. Manual by wi
 use Performance\Config;
 
 // Disable tool manual
-Config::set(Config::ENABLE_TOOL, false);
+Config::setEnableTool(false);
 
 // OR with the Laravel ENV file
 // Disable tool by the ENV by using the APP_DEBUG value.
-Config::set(Config::ENABLE_TOOL, 'ENV:APP_DEBUG');
+Config::setEnableTool('ENV:APP_DEBUG');
 ```
 
 ***
