@@ -7,7 +7,7 @@
     - [Code fragment](#code-fragment)
 
 ## Purpose
-You can track query and query time by using the Laravel query log inside the performance tool.
+Converter point label from 'CamelCase' to 'Camel Case'.
 
 ## Code
 ```php
