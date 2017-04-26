@@ -2,8 +2,8 @@
 - [Purpose](#purpose)
 - [Code](#code)
 - [Exemple](#exemple)
-    - [Normal state](#normal-state)
-    - [With config item](#with-config-item)
+    - [Query log resume](#query-log-resume)
+    - [Query log full](#query-log-full)
     - [Code fragment](#code-fragment)
 
 ## Purpose
@@ -28,10 +28,10 @@ $viewType | `string` | `resume` or `full` | `resume` | yes
 
 ## Exemple
 Note: pay attention on the point label name.
-### Normal state
+### Query log resume
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/config-query-resume.png" alt="PHP performance tool - Config::setQueryLog(true)" /></p>
 
-### With config item
+### Query log full
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/config-query-full.png" alt="PHP performance tool - Config::setQueryLog(true, 'full')" /></p>
 
 ## Code fragment
