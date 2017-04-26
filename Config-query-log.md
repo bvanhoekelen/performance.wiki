@@ -20,10 +20,10 @@ Config::setQueryLog(true);
 ```php
 Config::setQueryLog($status, $viewType = null);
 ```
-Item | Type | Accept | Default | Optional
+Item | Type | Accept | Default | Required
 --- | --- | --- | --- | ---
-$status | `bool` | `true` or `false `| `false` | no
-$viewType | `string` | `resume` or `full` | `resume` | yes
+$status | `bool` | `true` or `false `| `false` | yes
+$viewType | `string` | `resume` or `full` | `resume` | no
 ***
 
 ## Exemple
