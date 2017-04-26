@@ -22,4 +22,4 @@ Config item | default | explanation
 [Config::setEnableTool()](https://github.com/bvanhoekelen/performance/wiki/Config-enable-tool) | `true` | You can enable or disable the performance tool by boolean or ENV variable 
 [Config::setQueryLog()](https://github.com/bvanhoekelen/performance/wiki/Config-query-log) | `false` | Track database events using the laravel query log
 [Config::setPresenter()]() | `auto` | Force to use specified presenter (web er console)
-[Config::setPointLabelNice(https://github.com/bvanhoekelen/performance/wiki/Config-point-label-nice)]() | `false` | Formate the point label to nice result  
+[Config::setPointLabelNice()](https://github.com/bvanhoekelen/performance/wiki/Config-point-label-nice) | `false` | Formate the point label to nice result  
