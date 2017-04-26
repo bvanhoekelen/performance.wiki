@@ -20,6 +20,12 @@ Config::setEnableTool(false);
 // Disable tool by the ENV by using the APP_DEBUG value.
 Config::setEnableTool('ENV:APP_DEBUG');
 ```
+```php
+Config::setConsoleLive($status);
+```
+Item | Type | Accept | Default | Required
+--- | --- | --- | --- | ---
+$status | `bool` or `string` | `true`, `false ` or `ENV: APP_DEBUG `| `false` | yes
 
 ***
 
