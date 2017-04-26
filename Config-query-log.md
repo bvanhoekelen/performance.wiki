@@ -23,7 +23,7 @@ Config::setQueryLog($status, $viewType = null);
 Item | Type | Accept | Default | Required
 --- | --- | --- | --- | ---
 $status | `bool` | `true` or `false `| `false` | yes
-$viewType | `string` | `resume` or `full` | `resume` | no
+$viewType | `string` | `'resume'` or `'full'` | `resume` | no
 ***
 
 ## Exemple
