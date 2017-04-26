@@ -18,7 +18,7 @@ use Performance\Config;
 Config::setQueryLog(true);
 ```
 ```php
-Config::setQueryLog( <$status>, <optional:$viewType> );
+Config::setQueryLog($status, $viewType = null);
 ```
 Item | Type | Accept | Default | Optional
 --- | --- | --- | --- | ---
