@@ -13,8 +13,8 @@ You can specify if the console results are display live or not. When it live, th
 // Add namespace at the top 
 use Performance\Config;
 
-// Set config
-Config::set(Config::CONSOLE_LIVE, true);  // true or false
+// Set config item console live
+Config::setConsoleLive(true);  // status: true or false
 ```
 
 ***
