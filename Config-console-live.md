@@ -16,6 +16,12 @@ use Performance\Config;
 // Set config item console live
 Config::setConsoleLive(true);  // status: true or false
 ```
+```php
+Config:: setConsoleLive($status);
+```
+Item | Type | Accept | Default | Optional
+--- | --- | --- | --- | ---
+$status | `bool` | `true` or `false `| `false` | no
 
 ***
 
