@@ -19,6 +19,13 @@ use Performance\Config;
 // Set config
 Config::setPointLabelLTrim('stringAsMasker');
 ```
+```php
+Config:: setPointLabelLTrim($mask);
+```
+Item | Type | Accept | Default | Required
+--- | --- | --- | --- | ---
+$mask | `string` | `'mask'`| `false` | yes
+***
 
 ***
 
