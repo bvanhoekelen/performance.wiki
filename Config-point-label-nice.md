@@ -20,9 +20,9 @@ Config::setPointLabelNice(true);
 ```php
 Config::setPointLabelNice($status);
 ```
-Item | Type | Accept | Default | Optional
+Item | Type | Accept | Default | Required
 --- | --- | --- | --- | ---
-$status | `bool` | `true` or `false `| `false` | no
+$status | `bool` | `true` or `false `| `false` | yes
 ***
 
 ## Exemple
