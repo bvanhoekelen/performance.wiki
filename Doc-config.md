@@ -21,5 +21,5 @@ Config item | default | explanation
 [Config::setPointLabelRTrim()](https://github.com/bvanhoekelen/performance/wiki/Config-point-label-R-trim) | `false` | You can specify the right characters you want to strip form the point label
 [Config::setEnableTool()](https://github.com/bvanhoekelen/performance/wiki/Config-enable-tool) | `true` | You can enable or disable the performance tool by boolean or ENV variable 
 [Config::setQueryLog()](https://github.com/bvanhoekelen/performance/wiki/Config-query-log) | `false` | Track database events using the laravel query log
-[Config::setPresenter()]() | `auto` | Force to use specified presenter (web er console)
+[Config::setPresenter()](https://github.com/bvanhoekelen/performance/wiki/Config-presenter) | `auto` | Force to use specified presenter (web er console)
 [Config::setPointLabelNice()](https://github.com/bvanhoekelen/performance/wiki/Config-point-label-nice) | `false` | Formate the point label from 'CamelCase' to 'Camel Case'.
