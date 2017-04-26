@@ -19,9 +19,9 @@ Config::setConsoleLive(true);  // status: true or false
 ```php
 Config::setConsoleLive($status);
 ```
-Item | Type | Accept | Default | Optional
+Item | Type | Accept | Default | Required
 --- | --- | --- | --- | ---
-$status | `bool` | `true` or `false `| `false` | no
+$status | `bool` | `true` or `false `| `false` | yes
 
 ***
 
