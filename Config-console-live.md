@@ -17,7 +17,7 @@ use Performance\Config;
 Config::setConsoleLive(true);  // status: true or false
 ```
 ```php
-Config:: setConsoleLive($status);
+Config::setConsoleLive($status);
 ```
 Item | Type | Accept | Default | Optional
 --- | --- | --- | --- | ---
