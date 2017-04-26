@@ -32,7 +32,9 @@ class Foo
     public function __construct()
     {
         // You can specify the characters you want to strip
-        Config::set(Config::POINT_LABEL_LTRIM, 'synchronize');
+        Config::setPointLabelLTrim('synchronize');
+        Config::setPointLabelRTrim('Run');
+        Config::setPointLabelNice(true);
 
         $this->synchronizeTaskA();
         $this->synchronizeTaskB();
