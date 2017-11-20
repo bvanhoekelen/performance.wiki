@@ -18,7 +18,7 @@ $export = Performance::results(); // Print and return export handler
 $export = Performance::export(); // Only return export handler
 
 // Return all information
-dd($export->get());
+print_r($export->get());
 ```
 ***
 
@@ -29,7 +29,7 @@ Note: pay attention on the point label name.
 $export = Performance::export(); // Only return export
 
 // Return all information
-dump($export->get());
+print_r($export->get());
 ```
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/export-array.png" alt="PHP performance tool export to array object" /></p>
 
@@ -38,7 +38,7 @@ dump($export->get());
 $export = Performance::export(); // Only return export
 
 // Return all information
-dump($export->toJson());
+print_r($export->toJson());
 ```
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/export-json.png" alt="PHP performance tool export to Json" /></p>
 
@@ -47,7 +47,7 @@ dump($export->toJson());
 $export = Performance::export(); // Only return export
 
 // Return all information
-dump($export->file('export.txt'));
+print_r($export->file('export.txt'));
 ```
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/export-file.png" alt="PHP performance tool export to file" /></p>
 
@@ -74,17 +74,17 @@ $export = Performance::results(); // Print and return export handler
 $export = Performance::export(); // Only return export handler
 
 // Return all information
-dump($export->get());
+print_r($export->get());
 
 // Return all information in Json
-dump($export->toJson());
+print_r($export->toJson());
 
 // Return only config
-dump($export->config()->get());
+print_r($export->config()->get());
 
 // Return only points in Json
-dump($export->points()->toJson());
+print_r($export->points()->toJson());
 
 // Export to file
-dump($export->toFile('export.txt'));
+print_r($export->toFile('export.txt'));
 ```
