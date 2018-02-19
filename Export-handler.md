@@ -47,7 +47,7 @@ print_r($export->toJson());
 $export = Performance::export(); // Only return export
 
 // Return all information
-print_r($export->file('export.txt'));
+print_r($export->toFile('export.txt'));
 ```
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/export-file.png" alt="PHP performance tool export to file" /></p>
 
