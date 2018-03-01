@@ -4,6 +4,7 @@
 - [Exemple](#exemple)
     - [Console presenter](#console-presenter)
     - [Web presenter](#web-presenter)
+    - [Web console presenter](#web-console-presenter)
 
 ## Purpose
 Force to use specified presenter (web er console).
@@ -31,3 +32,10 @@ Note: pay attention on the point label name.
 
 ### Web presenter
 <p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/php-performance-tool-web-support.png" alt="PHP performance tool - Config:: setPresenter('web')" /></p>
+
+### Web console presenter
+Use the browser web console to view the test results completely.
+<p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/php-performance-tool-full-data-review.png" alt="PHP performance tool - web console" /></p>
+
+<p align="center"><img src="/bvanhoekelen/performance/raw/master/assets/raw/php-performance-tool-full-web-console.png" alt="PHP performance tool - web console safari" /></p>
+
