@@ -24,3 +24,4 @@ Config item | default | explanation
 [Config::setPresenter()](https://github.com/bvanhoekelen/performance/wiki/Config-presenter) | `auto` | Force to use specified presenter (web er console)
 [Config::setPointLabelNice()](https://github.com/bvanhoekelen/performance/wiki/Config-point-label-nice) | `false` | Formate the point label from 'CamelCase' to 'Camel Case'
 [Config::setRunInformation()](https://github.com/bvanhoekelen/performance/wiki/Config-run-information) | `false` | Display current username and php process id
+Config::setClearScreen() | `true` | Clean terminal screen before test
